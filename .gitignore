@@ -1,0 +1,51 @@
+# Secrets and environment-specific configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+*.jks
+*.keystore
+*service-account*.json
+*credentials*.json
+
+# Python-generated files
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+*.sqlite
+*.sqlite3
+*.db
+
+# Flutter-generated files
+.dart_tool/
+build/
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local scratch files and generated output
+/.scratch/
+/output/
+/tmp/
+/runtime/analysis-videos/
+/project_tree.txt
+/Backend/tests/fixtures/videos/
+/Backend/tests/output/
+/Backend/models/*.task
+/Backend/assets/improvement_videos/**/*.gif
+/Backend/runtime/
+/Backend/uploads/

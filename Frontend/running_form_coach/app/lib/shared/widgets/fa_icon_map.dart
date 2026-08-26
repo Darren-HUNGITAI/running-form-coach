@@ -1,0 +1,52 @@
+import 'package:font_awesome_flutter/font_awesome_flutter.dart';
+
+/// Maps the interface's Font Awesome class names (e.g. `fa-video`) to
+/// font_awesome_flutter's [FaIconData] constants, so call sites can carry
+/// the original `fa-xxx` string (easy to diff against the interface) instead of a
+/// Flutter-specific identifier. Extend this as new icons are needed in later
+/// phases — don't pre-populate icons nothing uses yet.
+const Map<String, FaIconData> faIconMap = {
+  'fa-house': FontAwesomeIcons.house,
+  'fa-chart-line': FontAwesomeIcons.chartLine,
+  'fa-video': FontAwesomeIcons.video,
+  'fa-robot': FontAwesomeIcons.robot,
+  'fa-gear': FontAwesomeIcons.gear,
+  'fa-cloud-upload-alt': FontAwesomeIcons.cloudArrowUp,
+  'fa-clock-rotate-left': FontAwesomeIcons.clockRotateLeft,
+  'fa-person-running': FontAwesomeIcons.personRunning,
+  'fa-user': FontAwesomeIcons.user,
+  'fa-arrow-right': FontAwesomeIcons.arrowRight,
+  'fa-chevron-right': FontAwesomeIcons.chevronRight,
+  'fa-arrow-left': FontAwesomeIcons.arrowLeft,
+  'fa-person': FontAwesomeIcons.person,
+  'fa-check': FontAwesomeIcons.check,
+  'fa-circle-info': FontAwesomeIcons.circleInfo,
+  'fa-crop': FontAwesomeIcons.crop,
+  'fa-bolt': FontAwesomeIcons.bolt,
+  'fa-images': FontAwesomeIcons.images,
+  'fa-camera-rotate': FontAwesomeIcons.cameraRotate,
+  'fa-circle-check': FontAwesomeIcons.circleCheck,
+  'fa-xmark': FontAwesomeIcons.xmark,
+  'fa-play': FontAwesomeIcons.play,
+  'fa-rotate-left': FontAwesomeIcons.rotateLeft,
+  'fa-floppy-disk': FontAwesomeIcons.floppyDisk,
+  'fa-wand-magic-sparkles': FontAwesomeIcons.wandMagicSparkles,
+  'fa-trash-can': FontAwesomeIcons.trashCan,
+  'fa-circle-notch': FontAwesomeIcons.circleNotch,
+  'fa-circle': FontAwesomeIcons.circle,
+  'fa-shoe-prints': FontAwesomeIcons.shoePrints,
+  'fa-dumbbell': FontAwesomeIcons.dumbbell,
+  'fa-chart-simple': FontAwesomeIcons.chartSimple,
+  'fa-diamond': FontAwesomeIcons.diamond,
+  'fa-circle-play': FontAwesomeIcons.circlePlay,
+  'fa-arrow-trend-up': FontAwesomeIcons.arrowTrendUp,
+  'fa-arrow-trend-down': FontAwesomeIcons.arrowTrendDown,
+  'fa-file-pdf': FontAwesomeIcons.filePdf,
+  'fa-chevron-down': FontAwesomeIcons.chevronDown,
+  'fa-paperclip': FontAwesomeIcons.paperclip,
+  'fa-paper-plane': FontAwesomeIcons.paperPlane,
+  'fa-file-lines': FontAwesomeIcons.fileLines,
+  'fa-shield-halved': FontAwesomeIcons.shieldHalved,
+  'fa-camera': FontAwesomeIcons.camera,
+  'fa-chevron-left': FontAwesomeIcons.chevronLeft,
+};

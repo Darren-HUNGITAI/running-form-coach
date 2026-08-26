@@ -1,0 +1,11 @@
+fastapi==0.140.7
+uvicorn[standard]==0.51.0
+SQLAlchemy==2.0.51
+PyMySQL==1.2.0
+python-dotenv==1.2.2
+python-multipart==0.0.32
+opencv-contrib-python==4.13.0.92
+mediapipe==0.10.35
+numpy==2.2.0
+pydantic==2.10.4
+opencc-python-reimplemented==0.1.7

@@ -1,0 +1,13 @@
+{
+  "cadence-overstride-rhythmic-run": "cadence_overstride/rhythmic_alternating_run.gif",
+  "knee-flexion-box-squat": "knee_flexion/box_squat.gif",
+  "knee-flexion-split-squat": "knee_flexion/split_squat.gif",
+  "pelvic-tilt-banded-lateral-walk": "pelvic_tilt/banded_lateral_walk.gif",
+  "pelvic-tilt-lateral-step-down": "pelvic_tilt/lateral_step_down.gif",
+  "trunk-lean-glute-bridge": "trunk_lean/glute_bridge.gif",
+  "trunk-lean-romanian-deadlift": "trunk_lean/romanian_deadlift.gif",
+  "trunk-rotation-pallof-press": "trunk_rotation/pallof_press.gif",
+  "trunk-rotation-side-plank": "trunk_rotation/side_plank.gif",
+  "vertical-oscillation-bent-knee-calf-raise": "vertical_oscillation/bent_knee_calf_raise.gif",
+  "vertical-oscillation-glute-bridge": "vertical_oscillation/glute_bridge.gif"
+}
