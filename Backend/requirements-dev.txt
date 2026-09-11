@@ -1,4 +1,4 @@
 -r requirements.txt
 pytest==8.3.4
 pdfplumber==0.11.10
-httpx2==2.0.0
+httpx2==2.12.0
